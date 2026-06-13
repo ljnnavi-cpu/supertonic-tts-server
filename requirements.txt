@@ -1,0 +1,3 @@
+supertonic[serve]
+fastapi
+uvicorn
